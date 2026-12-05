@@ -1,5 +1,5 @@
 # Keep the runtime base stable so image rebuilds use the reviewed Ubuntu image.
-FROM docker.io/library/ubuntu:24.04@sha256:1e0a86e57d247923571b75e0aaf48a1449cf8c543d51fb3e07a4a7d7bfa79316
+FROM docker.io/library/ubuntu:24.04@sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486
 
 # Keep release metadata overridable without adding a publishing step to the image build.
 ARG OCI_TITLE="Smart Meeting Recorder"
